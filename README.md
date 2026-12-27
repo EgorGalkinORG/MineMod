@@ -400,7 +400,7 @@ flowchart LR
 </h3>
 
 <p style="text-align: justify; font-size: 16px; line-height: 1.7;">
-    Готовий файл мода лежить у папці <b>releases</b> репозиторію: <b>releases/the-roots-of-ancient-magic.jar</b>. Для гри потрібні Minecraft Java Edition 1.20.1, Fabric Loader та Fabric API Java 17 вже вбудована в офіційний лаунчер.
+    Готовий <b>.jar</b> файл мода можна завантажити з <a href="https://modrinth.com/project/k35Zgpww">Modrinth</a> або <a href="https://www.curseforge.com/minecraft/mc-mods/the-roots-of-ancient-magic">CurseForge</a>. Оберіть версію для Minecraft Java Edition 1.20.1 на Fabric. Для гри потрібні Fabric Loader та Fabric API. Java 17 вже вбудована в офіційний лаунчер.
 </p>
 
 
@@ -412,7 +412,7 @@ flowchart LR
   <summary style="font-style: italic; font-size: 14px;">English translation</summary>
   <br>
   <p style="text-align: justify; font-size: 16px; line-height: 1.7;">
-      The ready-made mod file is in the <b>releases</b> folder of the repository: <b>releases/the-roots-of-ancient-magic.jar</b>. You need Minecraft Java Edition 1.20.1, Fabric Loader and Fabric API Java 17 is already bundled with the official launcher.
+      The ready-made mod <b>.jar</b> file can be downloaded from <a href="https://modrinth.com/project/k35Zgpww">Modrinth</a> or <a href="https://www.curseforge.com/minecraft/mc-mods/the-roots-of-ancient-magic">CurseForge</a>. Choose the version for Minecraft Java Edition 1.20.1 on Fabric. You need Fabric Loader and Fabric API. Java 17 is already bundled with the official launcher.
   </p>
 </details>
 <br>
